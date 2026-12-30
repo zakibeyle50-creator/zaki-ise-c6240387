@@ -1,5 +1,8 @@
 # Java Networking Search Exercises
 
+**Name:** Zaki Ise  
+**ID:** C6240387
+
 Java implementations of Linear Search and Binary Search applied to networking scenarios.
 
 ## Exercises
